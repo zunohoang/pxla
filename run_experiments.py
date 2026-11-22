@@ -3,7 +3,9 @@ import argparse
 import csv
 import importlib.metadata
 import json
+import os
 import platform
+import sys
 from pathlib import Path
 import time
 from dataclasses import replace
@@ -30,58 +32,120 @@ from src.features import FEATURE_DIM, FEATURE_GROUPS, FEATURE_NAMES, FEATURE_SCH
 from scripts.reference_methods import grabcut_reference
 
 
+def total_ram_gb():
+    """Installed RAM in GB where the OS exposes it without extra packages; else None."""
+    try:
+        if sys.platform == 'win32':
+            import ctypes
+
+            class Status(ctypes.Structure):
+                _fields_ = [('length', ctypes.c_ulong), ('load', ctypes.c_ulong),
+                            ('total', ctypes.c_ulonglong), ('avail', ctypes.c_ulonglong),
+                            ('page_total', ctypes.c_ulonglong), ('page_avail', ctypes.c_ulonglong),
+                            ('virtual_total', ctypes.c_ulonglong), ('virtual_avail', ctypes.c_ulonglong),
+                            ('extended', ctypes.c_ulonglong)]
+            status = Status()
+            status.length = ctypes.sizeof(Status)
+            ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(status))
+            return round(status.total / 2**30, 1)
+        return round(os.sysconf('SC_PAGE_SIZE') * os.sysconf('SC_PHYS_PAGES') / 2**30, 1)
+    except (AttributeError, OSError, ValueError):
+        return None
+
+
 def save_json(path, value):
     """Write readable UTF-8 JSON with no nonstandard NaN values."""
     Path(path).write_text(json.dumps(value, ensure_ascii=False, indent=2,
                                     allow_nan=False), encoding='utf-8')
 
 
-def evaluate_masks(rows, config, leaf_reference=False):
-    """Evaluate fixed segmentation config on manually supplied segtest masks."""
-    records = []
-    for r in rows:
-        if r['split'] != 'segtest' or not r['lesion_mask'] or not r['leaf_mask']:
+def load_gt(row, shape):
+    """Read GT masks resized to the processed image; leaf GT is optional.
+
+    RiceSeg provides lesion-only masks, so leaf_mask may be empty. JPG masks are
+    binarised at 127 after nearest-neighbour resizing.
+    """
+    masks = {}
+    with Image.open(row['path']) as original:
+        size = original.size
+    for key in ['leaf_mask', 'lesion_mask']:
+        if not row.get(key):
+            masks[key] = None
             continue
-        rgb = load_rgb(r['path'], config.max_side)
-        masks = {}
-        for key in ['leaf_mask', 'lesion_mask']:
-            with Image.open(r[key]) as im:
-                with Image.open(r['path']) as original:
-                    if im.size != original.size:
-                        raise ValueError('Mask must have original image dimensions: ' + r['id'])
-                masks[key] = np.array(im.convert('L').resize(
-                    (rgb.shape[1], rgb.shape[0]), Image.Resampling.NEAREST)) > 127
-        if np.any(masks['lesion_mask'] & ~masks['leaf_mask']):
-            raise ValueError('GT lesion outside GT leaf: ' + r['id'])
-        gt_leaf, gt_lesion = masks['leaf_mask'], masks['lesion_mask']
+        with Image.open(row[key]) as im:
+            if im.size != size:
+                raise ValueError('Mask must have original image dimensions: ' + row['id'])
+            masks[key] = np.array(im.convert('L').resize(
+                (shape[1], shape[0]), Image.Resampling.NEAREST)) > 127
+    gt_leaf, gt_lesion = masks['leaf_mask'], masks['lesion_mask']
+    if gt_leaf is not None:
         if not gt_leaf.any():
-            raise ValueError('Empty GT leaf mask: '+r['id'])
-        try:
-            override = grabcut_reference(rgb) if leaf_reference else None
-            out = process(rgb, config, override)
-            failure = None
-        except ValueError as exc:
-            out = dict(leaf=np.zeros_like(gt_leaf), lesion=np.zeros_like(gt_leaf), ratio=0.)
-            failure = str(exc)
-        # End-to-end IoU uses full image, so leaf omissions count as errors.
-        scores = overlap(out['lesion'], gt_lesion) if failure is None else dict(iou=0., dice=0.)
-        gt_ratio = gt_lesion.sum()/max(gt_leaf.sum(), 1)
-        records.append(dict(id=r['id'], crop=r.get('crop'), domain=r.get('domain'),
-                            processing_failed=failure is not None, error=failure, **scores,
-                            leaf_iou=overlap(out['leaf'], gt_leaf)['iou'],
-                            ratio_abs_error=abs(out['ratio']-float(gt_ratio)),
-                            empty_gt=not bool(gt_lesion.any())))
-    summary = dict(n=len(records), required=30, status='complete' if len(records) >= 30 else 'pending',
+            raise ValueError('Empty GT leaf mask: '+row['id'])
+        if np.any(gt_lesion & ~gt_leaf):
+            raise ValueError('GT lesion outside GT leaf: ' + row['id'])
+    return gt_leaf, gt_lesion
+
+
+def score_mask_row(row, config, leaf_reference=False):
+    """Process one annotated image end to end and compare with its GT masks."""
+    rgb = load_rgb(row['path'], config.max_side)
+    gt_leaf, gt_lesion = load_gt(row, rgb.shape[:2])
+    start = time.perf_counter()
+    try:
+        override = grabcut_reference(rgb) if leaf_reference else None
+        out = process(rgb, config, override)
+        failure = None
+    except ValueError as exc:
+        empty = np.zeros(rgb.shape[:2], bool)
+        out = dict(leaf=empty, lesion=empty, ratio=0., warnings=[])
+        failure = str(exc)
+    seconds = time.perf_counter() - start
+    pred = out['lesion']
+    # End-to-end IoU uses the full image, so leaf omissions count as errors.
+    scores = overlap(pred, gt_lesion) if failure is None else dict(iou=0., dice=0.)
+    tp = int((pred & gt_lesion).sum())
+    record = dict(id=row['id'], label=row.get('label'), crop=row.get('crop'), domain=row.get('domain'),
+                  processing_failed=failure is not None, error=failure, **scores,
+                  precision=tp/int(pred.sum()) if pred.any() else (1. if not gt_lesion.any() else 0.),
+                  recall=tp/int(gt_lesion.sum()) if gt_lesion.any() else (1. if not pred.any() else 0.),
+                  gt_image_fraction=float(gt_lesion.mean()), pred_image_fraction=float(pred.mean()),
+                  fraction_abs_error=abs(float(pred.mean()) - float(gt_lesion.mean())),
+                  pred_leaf_ratio=float(out['ratio']),
+                  # GT lesion measured against the predicted leaf; see segmentation report.
+                  gt_ratio_on_pred_leaf=float((gt_lesion & out['leaf']).sum()/out['leaf'].sum())
+                  if out['leaf'].any() else None,
+                  empty_gt=not bool(gt_lesion.any()), empty_pred=not bool(pred.any()),
+                  warnings=list(out.get('warnings', [])), seconds=seconds,
+                  leaf_iou=overlap(out['leaf'], gt_leaf)['iou'] if gt_leaf is not None else None,
+                  ratio_abs_error=abs(out['ratio'] - float(gt_lesion.sum()/gt_leaf.sum()))
+                  if gt_leaf is not None else None)
+    return record
+
+
+def summarise_masks(records, required=30):
+    """Mean/std of every available metric; keep failures in the denominator."""
+    summary = dict(n=len(records), required=required,
+                   status='complete' if len(records) >= required else 'pending',
                    failures=sum(r['processing_failed'] for r in records), records=records)
     if records:
-        summary['mean_std'] = {k: [float(np.mean([r[k] for r in records])),
-                                    float(np.std([r[k] for r in records], ddof=1))
-                                    if len(records) > 1 else 0.]
-                               for k in ['iou', 'dice', 'leaf_iou', 'ratio_abs_error']}
+        summary['mean_std'] = {}
+        for k in ['iou', 'dice', 'precision', 'recall', 'fraction_abs_error', 'leaf_iou', 'ratio_abs_error']:
+            values = [r[k] for r in records if r[k] is not None]
+            if values:
+                summary['mean_std'][k] = [float(np.mean(values)),
+                                          float(np.std(values, ddof=1)) if len(values) > 1 else 0.]
         nonempty = [r['iou'] for r in records if not r['empty_gt']]
         summary['nonempty_gt_iou'] = float(np.mean(nonempty)) if nonempty else None
         summary['empty_gt_count'] = sum(r['empty_gt'] for r in records)
+        summary['leaf_gt_available'] = sum(r['leaf_iou'] is not None for r in records)
     return summary
+
+
+def evaluate_masks(rows, config, leaf_reference=False, split='segtest'):
+    """Evaluate a fixed segmentation config on manually annotated masks of one split."""
+    records = [score_mask_row(r, config, leaf_reference) for r in rows
+               if r['split'] == split and r['lesion_mask']]
+    return summarise_masks(records)
 
 
 def main():
@@ -90,6 +154,7 @@ def main():
     p.add_argument('--manifest', default='data/manifest.csv')
     p.add_argument('--out', default='results')
     p.add_argument('--max-side', type=int, default=256)
+    p.add_argument('--models', default='models', help='Where to write <crop>_knn.npz')
     args = p.parse_args()
     outdir = Path(args.out)
     outdir.mkdir(parents=True, exist_ok=True)
@@ -101,10 +166,12 @@ def main():
         for name in ['metrics.json', 'cross_validation.json', 'verification.json', 'predictions.csv']:
             if (outdir/name).exists() and not (archive/name).exists():
                 shutil.copy2(outdir/name, archive/name)
-    Path('models').mkdir(exist_ok=True)
+    models_dir = Path(args.models)
+    models_dir.mkdir(parents=True, exist_ok=True)
     save_json(outdir / 'verification.json', verify())
     save_json(outdir / 'environment.json', dict(
         os=platform.platform(), processor=platform.processor(), python=platform.python_version(),
+        logical_cpus=os.cpu_count(), ram_gb=total_ram_gb(),
         packages={m: importlib.metadata.version(m) for m in
                   ['numpy', 'Pillow', 'opencv-python-headless', 'scikit-image',
                    'scikit-learn', 'streamlit', 'matplotlib']}))
@@ -187,7 +254,7 @@ def main():
                 cvrows.append(row)
         best = max(cvrows, key=lambda r: r['macro_f1_mean'])
         model = build(best).fit(x[train], y[train])
-        model.save(Path('models') / f'{crop}_knn.npz', config, crop,
+        model.save(models_dir / f'{crop}_knn.npz', config, crop,
                    sample_ids=[r['id'] for r in subset if r['split'] == 'train'])
         pred = model.predict(x[test]).astype(object)
         details = model.predict_details(x[test])
@@ -289,20 +356,12 @@ def main():
         fig.tight_layout()
         fig.savefig(outdir / f'{crop}_confusion.png', dpi=180)
         plt.close(fig)
-    report['segmentation'] = evaluate_masks(rows, config)
-    report['segmentation_comparison'] = {}
-    for method in ['hybrid', 'hsv', 'exg_otsu', 'exg_exr', 'hybrid_se1x7', 'hybrid_se7x1', 'grabcut_reference']:
-        method_config = replace(config, leaf_method=method if method in ['hybrid','hsv','exg_otsu','exg_exr'] else 'hybrid',
-                                morph_height=7 if method == 'hybrid_se7x1' else 1 if method == 'hybrid_se1x7' else 3,
-                                morph_width=7 if method == 'hybrid_se1x7' else 1 if method == 'hybrid_se7x1' else 3)
-        report['segmentation_comparison'][method] = evaluate_masks(
-            rows, method_config,
-            leaf_reference=method == 'grabcut_reference')
-    report['lesion_comparison'] = {}
-    for method in ['ab_distance', 'lab_rule', 'otsu_a']:
-        for clusters in [2, 3, 4] if method != 'otsu_a' else [2]:
-            report['lesion_comparison'][f'{method}_k{clusters}'] = evaluate_masks(
-                rows, replace(config, lesion_method=method, clusters=clusters))
+    # Default-config segtest summary; method comparisons, parameter sweeps on
+    # segval and failure analysis live in run_segmentation.py (results/segmentation.json).
+    segmentation = evaluate_masks(rows, config)
+    segmentation.pop('records', None)
+    segmentation['details'] = 'results/segmentation.json'
+    report['segmentation'] = segmentation
     report['field_requirement'] = 'complete' if report['field_photos'] >= 100 else 'pending'
     save_json(outdir / 'metrics.json', report)
     save_json(outdir / 'cross_validation.json', all_cv)

@@ -1,0 +1,2039 @@
+{
+  "model": "models/rice_knn.npz",
+  "model_classes": [
+    "bacterial_leaf_blight",
+    "brown_spot",
+    "leaf_smut"
+  ],
+  "known_classes_present": [
+    "bacterial_leaf_blight",
+    "brown_spot"
+  ],
+  "known": {
+    "n": 110,
+    "accuracy": 0.07272727272727272,
+    "macro_f1": 0.06751054852320675,
+    "confusion": [
+      [
+        0,
+        16,
+        39
+      ],
+      [
+        0,
+        8,
+        47
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "labels": [
+      "bacterial_leaf_blight",
+      "brown_spot",
+      "leaf_smut"
+    ],
+    "prediction_labels": [
+      "bacterial_leaf_blight",
+      "brown_spot",
+      "leaf_smut"
+    ],
+    "coverage": 0.5181818181818182,
+    "accepted_accuracy": 0.12280701754385964
+  },
+  "unknown_classes": {
+    "n": 110,
+    "rejected": 0.6909090909090909,
+    "predicted": {
+      "bacterial_leaf_blight": 0,
+      "brown_spot": 20,
+      "leaf_smut": 90,
+      "__segmentation_failed__": 0
+    }
+  },
+  "note": "Model trained on 90 UCI white-background images; tested on Sethy field images. Blast and tungro are not in the model, so the correct behaviour is rejection.",
+  "predictions": [
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_148",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 68.33412040899931,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_246",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.8,
+      "distance": 73.13781670479482,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_120",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.8,
+      "distance": 21.842718738478894,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_096",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.8,
+      "distance": 129.9376058815636,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_011",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 42.331392890116035,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_003",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 43.31096364709323,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_064",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 16.56976783396889,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_136",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 20.609545396461122,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_005",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 35.38265982610311,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_104",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.8,
+      "distance": 15.008236984864663,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_134",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 20.711854304785554,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_150",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 28.477519160587075,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_048",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 16.75459001504889,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_144",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 20.033464931713006,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_126",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 63.65230213514844,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_074",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.8,
+      "distance": 56.47426672088345,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_092",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 1.0,
+      "distance": 157.59268393419353,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_054",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 31.800987050179756,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_165",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 26.60126419186733,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_108",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.4,
+      "distance": 23.017902726271394,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_038",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 15.708747620603623,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_026",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 29.377141259712708,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_071",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.8,
+      "distance": 41.34810974693718,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_114",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 29.644619948020864,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_040",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.8,
+      "distance": 17.427633630415468,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_106",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 23.09245885914959,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_122",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 28.40701585785767,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_132",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.8,
+      "distance": 39.107811732885956,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_007",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 105.5487719086725,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_078",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 23.14905917684705,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_069",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 35.40174381870123,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_028",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 20.637172610213284,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_237",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 22.189419786352847,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_151",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.8,
+      "distance": 17.592087962244456,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_116",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 19.146450407518028,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_021",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 29.308457687606797,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_094",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 112.52365814932551,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_164",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 22.148360094032995,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_030",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 19.236043616799076,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_138",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 20.503225699132006,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_100",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 30.555999351784113,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_110",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 80.59955931403195,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_052",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.8,
+      "distance": 58.64282335606148,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_046",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 15.91461957696124,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_080",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 42.017672363709195,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_145",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 13.179996997937394,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_112",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 32.835136296494895,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_032",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 17.567873076715564,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_124",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 19.814667712075376,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_036",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 1.0,
+      "distance": 144.50527707360447,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_034",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 17.648123730510065,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_147",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 77.03068852055702,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_082",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 115.18960635144003,
+      "rejected": true
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_146",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.8,
+      "distance": 17.00591855445605,
+      "rejected": false
+    },
+    {
+      "id": "sethy_bacterial_leaf_blight_BACTERAILBLIGHT3_025",
+      "true": "bacterial_leaf_blight",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 18.165828504934705,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_026",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 38.451122658937855,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_033",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 18.94550701867272,
+      "rejected": false
+    },
+    {
+      "id": "sethy_blast_BLAST1_039",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 22.46366138086945,
+      "rejected": false
+    },
+    {
+      "id": "sethy_blast_BLAST1_069",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 54.49047971867559,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_005",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 107.15807875013947,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_038",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.2,
+      "distance": 35.11476593923043,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_057",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 41.08926516759971,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_021",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 164.96006079680924,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_017",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 71.90413548744986,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_047",
+      "true": "blast",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.4,
+      "distance": 14.88495744784384,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_055",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 87.7312340297471,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_063",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 15.55804281081819,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_003",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 43.84634164311363,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_054",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 66.48691621054591,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_067",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 18.441616152549475,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_056",
+      "true": "blast",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 19.536498923031257,
+      "rejected": false
+    },
+    {
+      "id": "sethy_blast_BLAST1_012",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.2,
+      "distance": 29.12321601499695,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_018",
+      "true": "blast",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 30.038915883314896,
+      "rejected": false
+    },
+    {
+      "id": "sethy_blast_BLAST1_013",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 71.36604086945816,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_073",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 87.48376582880772,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_062",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 20.223279717420755,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_027",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 55.38738830899632,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_001",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 96.80014610047597,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_042",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 36.42225094748821,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_011",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 98.9746507771453,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_028",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 28.28634081722863,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_071",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 27.938306460522444,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_061",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 77.4428380718621,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_040",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 20.317267928544254,
+      "rejected": false
+    },
+    {
+      "id": "sethy_blast_BLAST1_052",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 29.0613895770447,
+      "rejected": false
+    },
+    {
+      "id": "sethy_blast_BLAST1_078",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 18.580229696384436,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_020",
+      "true": "blast",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 30.91537671321981,
+      "rejected": false
+    },
+    {
+      "id": "sethy_blast_BLAST1_014",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 22.082036537384344,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_068",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 18.498054920113585,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_074",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.8,
+      "distance": 86.14350941594564,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_029",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.8,
+      "distance": 31.35179700958593,
+      "rejected": false
+    },
+    {
+      "id": "sethy_blast_BLAST1_036",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 27.30968517407695,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_006",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.8,
+      "distance": 17.701040630406737,
+      "rejected": false
+    },
+    {
+      "id": "sethy_blast_BLAST1_075",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.8,
+      "distance": 60.29407773965816,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_077",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.8,
+      "distance": 19.871965026077987,
+      "rejected": false
+    },
+    {
+      "id": "sethy_blast_BLAST1_049",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 16.55685970127584,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_059",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 20.910380542431742,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_010",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.8,
+      "distance": 28.530518134302525,
+      "rejected": false
+    },
+    {
+      "id": "sethy_blast_BLAST1_030",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 20.193135134395067,
+      "rejected": false
+    },
+    {
+      "id": "sethy_blast_BLAST1_079",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 24.800559346773447,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_002",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 26.2106923404948,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_023",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.8,
+      "distance": 97.01766655048156,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_045",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 16.59702415464567,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_043",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 18.843016917223483,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_046",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.2,
+      "distance": 43.24497456257957,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_019",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 115.91564310536802,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_064",
+      "true": "blast",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 23.639536852116255,
+      "rejected": false
+    },
+    {
+      "id": "sethy_blast_BLAST1_015",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 69.1655328400739,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_076",
+      "true": "blast",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 17.410886529173265,
+      "rejected": true
+    },
+    {
+      "id": "sethy_blast_BLAST1_022",
+      "true": "blast",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 34.76735698128488,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_025",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 31.294797233749517,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_023",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 17.385705564155142,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_004",
+      "true": "brown_spot",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.8,
+      "distance": 28.35391393356277,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_051",
+      "true": "brown_spot",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 18.40707248917638,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_056",
+      "true": "brown_spot",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 24.749164474054794,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_087",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 17.688684003947575,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_081",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 17.946944794832834,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_027",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 56.115306948928854,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_071",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 20.453132048586067,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_070",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 21.543465598618262,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_066",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 22.344661733964937,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_006",
+      "true": "brown_spot",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.8,
+      "distance": 29.861103812546833,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_045",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 24.434406664316956,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_084",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 27.794069445225144,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_047",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 22.76947586162524,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_037",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 24.06832865602434,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_018",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 21.11291668647822,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_094",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 27.892772722762963,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_086",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 54.60930255708562,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_063",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 18.150730002650604,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_057",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 19.65361349910423,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_007",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.2,
+      "distance": 42.44411231345855,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_072",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 25.467053964478673,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_065",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 18.23284647106658,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_068",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 15.276033841599501,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_093",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 24.1588896109479,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_099",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 16.058259030848898,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_092",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 21.513090000170166,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_069",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 26.121140527369644,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_003",
+      "true": "brown_spot",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.8,
+      "distance": 23.643807258039402,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_091",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 19.525905734352584,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_054",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 14.426315577300983,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_044",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 36.399065360410226,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_083",
+      "true": "brown_spot",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 18.432215571408438,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_031",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 20.53141998293019,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_100",
+      "true": "brown_spot",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 22.465530928641748,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_058",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 17.48289745474305,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_079",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 29.50291013929269,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_076",
+      "true": "brown_spot",
+      "known": true,
+      "label": "brown_spot",
+      "vote": 0.4,
+      "distance": 23.956304727007247,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_029",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 17.97986382246124,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_040",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.8,
+      "distance": 97.26636420811671,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_048",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 18.59340750525389,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_095",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 20.925346112887077,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_088",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 25.15014989607201,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_059",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 17.396379826716768,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_008",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.2,
+      "distance": 38.989808065264135,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_028",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 69.46699683329399,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_002",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.2,
+      "distance": 35.345766666403314,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_033",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 15.979538029836592,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_061",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 32.80130633136473,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_089",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 51.40367310734115,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_038",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 34.430986407317626,
+      "rejected": true
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_074",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 22.919925215207748,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_035",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 31.017687521090075,
+      "rejected": false
+    },
+    {
+      "id": "sethy_brown_spot_BROWNSPOT1_064",
+      "true": "brown_spot",
+      "known": true,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 17.835511618783013,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_080",
+      "true": "tungro",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.8,
+      "distance": 21.382541226042374,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_053",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 126.72768275881238,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_201",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 51.94101287627488,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_051",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 116.35371568447161,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_190",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 25.754820473381923,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_065",
+      "true": "tungro",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 22.70117560638971,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_270",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.0,
+      "distance": 29.020225270244616,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_036",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 72.77027691208733,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_008",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 56.46139834677377,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_011",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 61.53506104038999,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_078",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 30.609159021045613,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_070",
+      "true": "tungro",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 24.18339868943238,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_213",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 26.499485003547626,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_067",
+      "true": "tungro",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 20.413180197050067,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_122",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.8,
+      "distance": 30.9729762353909,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_207",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 27.195670761116176,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_161",
+      "true": "tungro",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 22.728285866559123,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_041",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 76.03686978049167,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_056",
+      "true": "tungro",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 32.984137531573055,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_024",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 75.8471347919668,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_032",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 99.5597108537358,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_202",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 60.73359652480685,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_034",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 85.49853501249329,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_046",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 60.116644982930474,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_138",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 29.60496657700261,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_112",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.2,
+      "distance": 25.80531911780373,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_021",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 55.01604854630872,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_005",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 34.62691363503582,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_241",
+      "true": "tungro",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 27.827399359459925,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_075",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 33.74015907419613,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_133",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 29.251379379765048,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_251",
+      "true": "tungro",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.8,
+      "distance": 23.639634503251266,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_077",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 36.11302707858185,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_026",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 53.79716745231202,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_044",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 61.41869374759537,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_227",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 31.81156062736074,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_002",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 43.932952674245314,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_082",
+      "true": "tungro",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.8,
+      "distance": 22.09261866588774,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_038",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 90.53154598846028,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_091",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 23.82643508564314,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_006",
+      "true": "tungro",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 29.710908638303927,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_143",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 28.081305854921276,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_015",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 41.25232487179652,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_004",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 33.59728496043588,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_069",
+      "true": "tungro",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.8,
+      "distance": 21.740749300524254,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_023",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 80.38346911813949,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_083",
+      "true": "tungro",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.8,
+      "distance": 22.36887952814884,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_123",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 29.619329950541932,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_271",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.4,
+      "distance": 34.600177663161055,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_099",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 22.752351062731154,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_043",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 82.94182874205443,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_064",
+      "true": "tungro",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.4,
+      "distance": 28.221419076301892,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_128",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 50.52422332259277,
+      "rejected": true
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_106",
+      "true": "tungro",
+      "known": false,
+      "label": "brown_spot",
+      "vote": 0.6,
+      "distance": 25.979360669222373,
+      "rejected": false
+    },
+    {
+      "id": "sethy_tungro_TUNGRO1_025",
+      "true": "tungro",
+      "known": false,
+      "label": "leaf_smut",
+      "vote": 0.6,
+      "distance": 86.13019177950882,
+      "rejected": true
+    }
+  ]
+}

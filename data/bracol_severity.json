@@ -1,0 +1,9396 @@
+{
+ "bracol_brown_spot_20": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_232": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_233": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_234": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_235": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_236": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_237": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_238": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_239": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_240": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_241": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_242": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_243": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_244": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_245": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_246": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_247": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_248": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_249": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_250": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_251": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_252": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_253": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_254": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_255": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_256": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_257": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_258": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_259": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_260": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_261": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_262": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_263": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_264": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_265": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_266": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_267": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_268": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_269": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_270": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_271": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_272": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_273": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_274": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_275": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_276": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_277": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_278": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_279": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_280": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_281": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_282": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_283": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_284": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_285": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_286": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_287": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_288": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_289": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_290": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_291": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_292": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_293": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_294": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_295": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_296": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_297": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_298": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_299": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_300": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_301": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_302": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_303": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_304": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_305": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_306": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_307": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_308": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_309": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_310": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_311": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_312": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_313": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_314": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_315": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_316": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_317": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_318": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_319": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_320": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_321": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_322": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_323": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_324": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_325": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_326": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_327": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_328": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_329": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_330": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_331": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_332": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_333": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_334": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_335": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_336": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_337": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_338": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_339": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_340": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_341": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_342": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_343": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_344": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_345": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_346": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_347": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_348": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_349": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_350": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_351": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_352": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_353": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_354": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_355": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_356": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_357": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_358": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_359": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_360": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_361": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_362": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_363": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_364": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_365": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_366": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_367": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_368": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_369": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_370": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_371": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_372": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_373": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_374": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_375": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_376": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_377": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_378": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_379": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_380": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_381": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_382": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_383": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_384": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_385": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_386": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_387": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_388": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_389": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_390": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_391": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_392": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_393": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_394": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_395": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_396": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_397": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_398": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_399": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_400": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_401": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_402": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_403": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_404": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_405": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_406": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_407": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_408": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_409": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_410": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_411": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_412": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_413": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_414": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_415": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_416": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_417": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_418": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_419": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_420": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_421": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_422": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_423": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_424": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_425": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_426": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_427": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_428": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_429": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_430": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_431": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_432": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_433": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_434": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_435": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_436": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_437": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_438": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_440": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_441": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_442": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_443": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_444": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_445": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_448": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_449": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_450": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_451": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 1
+ },
+ "bracol_brown_spot_452": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_453": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_454": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_455": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_456": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_457": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_458": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_459": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_460": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_461": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_462": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_463": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_464": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_465": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_467": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_468": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_469": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_470": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_471": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_472": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_473": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_474": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 1
+ },
+ "bracol_brown_spot_475": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_476": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_477": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_478": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_479": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_480": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_481": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_482": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_483": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_484": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_485": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_486": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_487": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_488": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_489": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_490": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_491": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_492": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_493": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_495": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_496": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_497": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_498": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_499": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_500": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_501": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_502": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_503": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_505": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_506": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_507": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_508": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_509": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_510": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_511": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_512": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_513": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_514": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_515": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_516": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_518": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_519": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_520": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_521": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_523": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_524": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_526": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 1
+ },
+ "bracol_brown_spot_528": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_529": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_530": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_531": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_532": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_533": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_534": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_536": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 1
+ },
+ "bracol_brown_spot_537": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_538": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_539": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_540": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_541": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_542": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_543": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_544": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_545": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_546": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_547": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_548": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_549": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_550": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_551": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_553": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_554": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_556": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_557": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_559": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_563": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_564": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_574": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_591": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_592": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_595": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_610": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_617": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_628": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_640": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_645": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_646": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_647": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_651": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_654": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_655": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_657": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_658": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_661": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_666": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_669": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_670": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_673": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_677": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_683": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_1148": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_1149": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_1179": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_1185": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_1195": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_brown_spot_1736": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_cercospora_55": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_62": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_439": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_466": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_494": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_504": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 1
+ },
+ "bracol_cercospora_517": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_525": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_535": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 1
+ },
+ "bracol_cercospora_555": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_562": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_566": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_567": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_569": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_577": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_579": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_594": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_604": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_611": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_634": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_648": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_652": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 1
+ },
+ "bracol_cercospora_653": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_659": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_679": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_682": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1013": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1016": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1045": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1065": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1067": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1083": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1090": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1091": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1101": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1158": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1159": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1175": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1200": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1202": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1205": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1214": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1215": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1220": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1221": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1246": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1249": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1251": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1252": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1256": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1313": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1323": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1333": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1357": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1361": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1387": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1393": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1403": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1404": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1410": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1416": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1417": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1438": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1441": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1444": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1446": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1453": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1462": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1469": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1478": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1484": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1485": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1496": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1501": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1538": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1549": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1550": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1553": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1555": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1573": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1574": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1575": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1576": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1577": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1578": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1579": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1582": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1589": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1591": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1601": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1604": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1608": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1611": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1618": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1621": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1625": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1630": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1631": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1634": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1636": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1642": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1644": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1653": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1654": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1655": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1658": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1659": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1660": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1661": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1663": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1669": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1673": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1675": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1676": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1677": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1686": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1689": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1697": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1700": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1706": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1708": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1711": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1718": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1719": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1720": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1724": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1725": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1727": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1728": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1730": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1732": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1733": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1735": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1741": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1745": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_cercospora_1746": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_healthy_1": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_2": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_3": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_4": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_5": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_6": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_10": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_11": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_12": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_13": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_14": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_15": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_16": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_17": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_18": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_19": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_170": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_174": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_175": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_176": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_177": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_178": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_179": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_180": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_181": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_182": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_183": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_184": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_185": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_186": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_187": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_188": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_189": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_190": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_191": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_192": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_193": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_194": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_195": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_196": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_197": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_198": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_199": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_200": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_201": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_202": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_203": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_204": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_205": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_206": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_207": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_208": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_209": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_210": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_211": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_231": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_446": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_565": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_568": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_571": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_573": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_578": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_581": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_582": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_583": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_587": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_600": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_601": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_602": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_603": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_612": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_613": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_614": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_616": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_618": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_624": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_625": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_626": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_627": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_629": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_630": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_631": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_633": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_635": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_642": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_643": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_649": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_656": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_667": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_674": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_684": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_685": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_687": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1001": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1006": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1007": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1037": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1047": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1048": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1049": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1054": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1066": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1069": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1071": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1076": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1081": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1084": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1089": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1093": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1105": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1110": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1115": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1116": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1118": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1124": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1127": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1134": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1151": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1152": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1156": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1164": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1169": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1180": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1181": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1183": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1184": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1187": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1193": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1194": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1196": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1198": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1201": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1218": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1226": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1228": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1229": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1230": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1370": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1624": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1683": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1685": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_healthy_1742": {
+  "severity": 0,
+  "miner": 0,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_21": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_22": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_23": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_24": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_25": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_26": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_27": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_28": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_29": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_30": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_31": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_32": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_33": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_34": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_35": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_36": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_37": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_38": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_39": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_40": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_41": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_42": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_43": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_44": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_45": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_46": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_47": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_48": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_49": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_50": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_51": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_52": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_53": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_54": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_leaf_miner_56": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_57": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_58": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_leaf_miner_59": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_60": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_61": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_leaf_miner_63": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_64": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_65": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_66": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_67": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_68": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_137": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_212": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_213": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_214": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_215": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_216": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_217": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_218": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_219": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_220": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_221": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_222": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_223": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_224": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_225": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_226": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_227": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_228": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_229": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_230": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_leaf_miner_447": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_575": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_576": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_580": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_584": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_585": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_588": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_607": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_620": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_622": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_623": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_632": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_644": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_660": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 1,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_662": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_663": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_676": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_678": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_680": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_686": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1000": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1002": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1003": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1004": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1005": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1010": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1012": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1014": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1015": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1017": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1019": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1020": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1021": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1023": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1024": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1025": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1026": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1028": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1029": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1030": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1031": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1032": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1033": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_leaf_miner_1035": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1038": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1040": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1041": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_leaf_miner_1042": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1043": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1044": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1050": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1051": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1053": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1055": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1056": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1057": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1058": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1059": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1061": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1062": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1063": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1064": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1068": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1070": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1072": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1073": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1074": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1075": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1077": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1078": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1082": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1086": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1088": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1092": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1096": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1097": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1098": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1099": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1100": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1102": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1104": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1106": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1107": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1108": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1109": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1113": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1114": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1117": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1119": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1120": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1121": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1123": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1126": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1128": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1129": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1130": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1131": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1132": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1133": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1135": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1136": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1137": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1138": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1139": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1141": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1142": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1143": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_leaf_miner_1144": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1145": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1146": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1147": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1153": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1155": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1157": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1160": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1161": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1162": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1163": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1165": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1166": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1167": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_leaf_miner_1170": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1171": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1172": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1173": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1176": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1177": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1178": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_leaf_miner_1182": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1188": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1189": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1190": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1192": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1197": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1199": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1203": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1204": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1207": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1208": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1210": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1211": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1212": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1213": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1216": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1217": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1219": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1222": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1223": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1224": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1225": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1227": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1242": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1244": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_leaf_miner_1247": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1301": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1305": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1310": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1311": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1312": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1316": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1321": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1322": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1324": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_leaf_miner_1343": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1351": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1362": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1392": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_leaf_miner_1412": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1421": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1435": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1451": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1452": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1458": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1459": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1477": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1480": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_leaf_miner_1482": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1487": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1499": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1504": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1509": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1512": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1519": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1542": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1562": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1585": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_leaf_miner_1714": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 0,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_100": {
+  "severity": 4,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_101": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_102": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_103": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_104": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_105": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_106": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_107": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_108": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_109": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_110": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_111": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_112": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_113": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_114": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_115": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_116": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_117": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_118": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_119": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_120": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_121": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_122": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_123": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_124": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_125": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_126": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_127": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_128": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_129": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_130": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_131": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_132": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_133": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_134": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_135": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_136": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_138": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_139": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_140": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_141": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_142": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_143": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_144": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_145": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_146": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_147": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_148": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_149": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_150": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_151": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_152": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_153": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_154": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_155": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_156": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_157": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_158": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_159": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_160": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_161": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_162": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_163": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_164": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_165": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_166": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_167": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_168": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_169": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_171": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_172": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_173": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_522": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_527": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_558": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_560": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_561": {
+  "severity": 4,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_570": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_572": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_586": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_589": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_590": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_593": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_596": {
+  "severity": 4,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_597": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_598": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_599": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_605": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_606": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_609": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_615": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_619": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_621": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_636": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_637": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_638": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_641": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_650": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_664": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_665": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_681": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1008": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1009": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1018": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1022": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1027": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1034": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1036": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1052": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1060": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1079": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1080": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1085": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1094": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1095": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1103": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1111": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1112": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1122": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1125": {
+  "severity": 4,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1140": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1150": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1168": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1174": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1191": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1206": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1209": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1231": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1232": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1233": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1234": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1235": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1236": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1237": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1238": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1239": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1240": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1241": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1243": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1245": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1248": {
+  "severity": 4,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1253": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1254": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1255": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1258": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1259": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1261": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1262": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1263": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1264": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1265": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1266": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1267": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1268": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1269": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1270": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1271": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1272": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1273": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1274": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1275": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1276": {
+  "severity": 4,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1277": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1278": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1279": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1280": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1281": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1282": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1283": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1284": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1285": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1286": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1287": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1288": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1289": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1290": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1291": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1292": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1293": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1294": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1295": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1296": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1297": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1298": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1299": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1300": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1302": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1303": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1304": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1306": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1307": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1308": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1309": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1315": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1318": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1319": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1320": {
+  "severity": 4,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1325": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1326": {
+  "severity": 4,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1327": {
+  "severity": 4,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1328": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1329": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1330": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1332": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1334": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1335": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1336": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1337": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1338": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1339": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1340": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1341": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1342": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1344": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1345": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1346": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1347": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1348": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1349": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1350": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1352": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1353": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1354": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1355": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1356": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1358": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1359": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1360": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1363": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1364": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1365": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1366": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1367": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1368": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1369": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1371": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1372": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1373": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1374": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1375": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1376": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1377": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1378": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1381": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1382": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1383": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1384": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1385": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1386": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1388": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1389": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1390": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1391": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1395": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1396": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1397": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1398": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1399": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1400": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1401": {
+  "severity": 4,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1402": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1405": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1406": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1407": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1408": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1409": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1411": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1413": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1414": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1418": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1419": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1420": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1422": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1423": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1424": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1425": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1427": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1428": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1429": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1430": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1431": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1432": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1433": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1434": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1436": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1437": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1439": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1440": {
+  "severity": 3,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1442": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1443": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1445": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1447": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1448": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1449": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1454": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1455": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1456": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1457": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1460": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1461": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1463": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1464": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1465": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1466": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1467": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1468": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1470": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1472": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1473": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1474": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1475": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1476": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1479": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1481": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1483": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1486": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1488": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1490": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1491": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1492": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1493": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1494": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1495": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1498": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1500": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1502": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1503": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1505": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1506": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1507": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1508": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1510": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1513": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1515": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1516": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1517": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1518": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1520": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1522": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1523": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1524": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1526": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1527": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1528": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1529": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1530": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1531": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1532": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1533": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1534": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1535": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1536": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1537": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1539": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1540": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1541": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1543": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1544": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1546": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1547": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1548": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1551": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1552": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1554": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1557": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1559": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1560": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1561": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1563": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1564": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1566": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1567": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1568": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1570": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1571": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1572": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1580": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1581": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1583": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1584": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1586": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1590": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1593": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1594": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1595": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1597": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1598": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1599": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1600": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1602": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1603": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1605": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1606": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1607": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1609": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1612": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1613": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1614": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1616": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1617": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1620": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1622": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1623": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1626": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1627": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1628": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1629": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1632": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1633": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1635": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1637": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1639": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1641": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1645": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1646": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1647": {
+  "severity": 4,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1648": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1649": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1650": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1651": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1652": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1656": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1657": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1662": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1664": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1666": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1667": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1668": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1671": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1672": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1674": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1678": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1679": {
+  "severity": 2,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1680": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1681": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1682": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1684": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1687": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1688": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1692": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1693": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1694": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1695": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1698": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1699": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1701": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1702": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1704": {
+  "severity": 4,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1705": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1707": {
+  "severity": 3,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1709": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1710": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1712": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1716": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1717": {
+  "severity": 1,
+  "miner": 1,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1721": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1726": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1729": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1734": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1737": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1738": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1740": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1743": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 0
+ },
+ "bracol_rust_1744": {
+  "severity": 2,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ },
+ "bracol_rust_1747": {
+  "severity": 1,
+  "miner": 0,
+  "rust": 1,
+  "phoma": 0,
+  "cercospora": 1
+ }
+}

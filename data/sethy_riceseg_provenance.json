@@ -1,0 +1,45 @@
+{
+  "images": {
+    "title": "Rice Leaf Disease Image Samples (Sethy, 2020)",
+    "doi": "https://doi.org/10.17632/fwcj7stb8r.1",
+    "license": "CC BY 4.0",
+    "paper": "Sethy et al. (2020) Computers and Electronics in Agriculture 175:105527"
+  },
+  "masks": {
+    "title": "RiceSeg-5932 (Zinsou & Houndji, 2025)",
+    "doi": "https://doi.org/10.17632/92jc6w6mcy.1",
+    "license": "CC BY 4.0",
+    "note": "Lesion-only masks, JPG, white lesion on black; no leaf masks."
+  },
+  "audit": {
+    "files": 5932,
+    "exact_duplicate_files": 1138,
+    "excluded_rotated_block": 100,
+    "near_duplicate_merges": 696,
+    "unique_files_after_exact_dedup": 4694,
+    "independent_groups": 361
+  },
+  "independent_groups_per_class": {
+    "bacterial_leaf_blight": 75,
+    "blast": 80,
+    "brown_spot": 101,
+    "tungro": 105
+  },
+  "selection": {
+    "seed": 42,
+    "segval_per_class": 20,
+    "segtest_per_class": 55,
+    "counts": {
+      "bacterial_leaf_blight:segval": 20,
+      "bacterial_leaf_blight:segtest": 55,
+      "blast:segval": 20,
+      "blast:segtest": 55,
+      "brown_spot:segval": 20,
+      "brown_spot:segtest": 55,
+      "tungro:segval": 20,
+      "tungro:segtest": 55
+    }
+  },
+  "near_duplicate_threshold": 6.0,
+  "limitation": "Augmented copies are removed by index, exact hash and flip/rotation-invariant thumbnail matching; copies altered in other ways (crop, scale, colour) may remain undetected."
+}

@@ -816,8 +816,8 @@
         }
       ],
       "processing_time": {
-        "mean_ms": 364.4638797317311,
-        "std_ms": 39.35739201771441
+        "mean_ms": 287.16206780915275,
+        "std_ms": 42.4676309287546
       },
       "preprocessing_cv": [
         {
@@ -1352,8 +1352,8 @@
         }
       ],
       "processing_time": {
-        "mean_ms": 262.38819916667734,
-        "std_ms": 80.94598955720835
+        "mean_ms": 172.60918083332703,
+        "std_ms": 52.37325646762688
       },
       "preprocessing_cv": [
         {
@@ -1405,109 +1405,7 @@
     "required": 30,
     "status": "pending",
     "failures": 0,
-    "records": []
-  },
-  "segmentation_comparison": {
-    "hybrid": {
-      "n": 0,
-      "required": 30,
-      "status": "pending",
-      "failures": 0,
-      "records": []
-    },
-    "hsv": {
-      "n": 0,
-      "required": 30,
-      "status": "pending",
-      "failures": 0,
-      "records": []
-    },
-    "exg_otsu": {
-      "n": 0,
-      "required": 30,
-      "status": "pending",
-      "failures": 0,
-      "records": []
-    },
-    "exg_exr": {
-      "n": 0,
-      "required": 30,
-      "status": "pending",
-      "failures": 0,
-      "records": []
-    },
-    "hybrid_se1x7": {
-      "n": 0,
-      "required": 30,
-      "status": "pending",
-      "failures": 0,
-      "records": []
-    },
-    "hybrid_se7x1": {
-      "n": 0,
-      "required": 30,
-      "status": "pending",
-      "failures": 0,
-      "records": []
-    },
-    "grabcut_reference": {
-      "n": 0,
-      "required": 30,
-      "status": "pending",
-      "failures": 0,
-      "records": []
-    }
-  },
-  "lesion_comparison": {
-    "ab_distance_k2": {
-      "n": 0,
-      "required": 30,
-      "status": "pending",
-      "failures": 0,
-      "records": []
-    },
-    "ab_distance_k3": {
-      "n": 0,
-      "required": 30,
-      "status": "pending",
-      "failures": 0,
-      "records": []
-    },
-    "ab_distance_k4": {
-      "n": 0,
-      "required": 30,
-      "status": "pending",
-      "failures": 0,
-      "records": []
-    },
-    "lab_rule_k2": {
-      "n": 0,
-      "required": 30,
-      "status": "pending",
-      "failures": 0,
-      "records": []
-    },
-    "lab_rule_k3": {
-      "n": 0,
-      "required": 30,
-      "status": "pending",
-      "failures": 0,
-      "records": []
-    },
-    "lab_rule_k4": {
-      "n": 0,
-      "required": 30,
-      "status": "pending",
-      "failures": 0,
-      "records": []
-    },
-    "otsu_a_k2": {
-      "n": 0,
-      "required": 30,
-      "status": "pending",
-      "failures": 0,
-      "records": []
-    }
+    "details": "results/segmentation.json"
   },
   "field_requirement": "pending"
 }

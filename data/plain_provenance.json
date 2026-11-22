@@ -1,0 +1,70 @@
+{
+  "bracol": {
+    "dataset": "BRACOL leaf dataset",
+    "doi": "https://doi.org/10.17632/yy2k5y8mxg.1",
+    "license": "CC BY 4.0",
+    "csv_rows": 1747,
+    "images_present": 1402,
+    "missing_images_in_release": 345,
+    "dropped": {
+      "predominant_stress_5_unresolvable": 59,
+      "unreadable_or_truncated_file:688.jpg": 1
+    },
+    "used": 1342,
+    "near_duplicate_merges": 0,
+    "per_class_split": {
+      "healthy": {
+        "train": 99,
+        "test": 43
+      },
+      "leaf_miner": {
+        "train": 177,
+        "test": 76
+      },
+      "rust": {
+        "train": 325,
+        "test": 140
+      },
+      "brown_spot": {
+        "train": 242,
+        "test": 104
+      },
+      "cercospora": {
+        "train": 95,
+        "test": 41
+      }
+    },
+    "multi_stress_images": 278,
+    "limitation": "No leaf/plant IDs; groups are single images. Predominant-stress labels; multi-stress leaves keep only the predominant label. Severity bins come from automatic segmentation, not hand masks."
+  },
+  "dhan": {
+    "dataset": "Dhan-Shomadhan white-background subset",
+    "doi": "https://doi.org/10.17632/znsxdctwtt.1",
+    "license": "CC BY 4.0",
+    "used": 769,
+    "near_duplicate_merges": 1,
+    "per_class_split": {
+      "brown_spot": {
+        "train": 63,
+        "test": 27
+      },
+      "leaf_scald": {
+        "train": 100,
+        "test": 43
+      },
+      "blast": {
+        "train": 139,
+        "test": 59
+      },
+      "tungro": {
+        "train": 83,
+        "test": 36
+      },
+      "sheath_blight": {
+        "train": 153,
+        "test": 66
+      }
+    },
+    "limitation": "No plant IDs; groups are single images unless thumbnails are near-identical."
+  }
+}

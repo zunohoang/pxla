@@ -1,0 +1,877 @@
+{
+  "schema": "leaflab-3",
+  "feature_dim": 403,
+  "feature_groups": {
+    "color": 102,
+    "texture": 26,
+    "shape": 7,
+    "lesion": 135,
+    "leaf": 268,
+    "all": 403
+  },
+  "seed": 42,
+  "config": {
+    "max_side": 256,
+    "clusters": 3,
+    "seed": 42,
+    "exg": 0.04,
+    "saturation": 0.15,
+    "lesion_a": -3.0,
+    "lesion_b": 8.0,
+    "dark_l": 30.0,
+    "preprocessing": true,
+    "white_balance": true,
+    "clahe_clip": 2.0,
+    "clahe_tiles": 8,
+    "median": false,
+    "exclude_glare": true,
+    "leaf_method": "hybrid",
+    "morph_height": 3,
+    "morph_width": 3,
+    "lesion_method": "ab_distance",
+    "lesion_min_distance": 8.0,
+    "min_lesion_pixels": 3,
+    "lesion_close": false
+  },
+  "crops": {
+    "rice": {
+      "n_train": 538,
+      "n_test": 231,
+      "labels": [
+        "blast",
+        "brown_spot",
+        "leaf_scald",
+        "sheath_blight",
+        "tungro"
+      ],
+      "selected": {
+        "crop": "rice",
+        "method": "kernel_ridge",
+        "features": "all",
+        "k": 5,
+        "lda": null,
+        "gamma": 0.3,
+        "alpha": 0.1,
+        "macro_f1_mean": 0.7038186369468618,
+        "macro_f1_std": 0.016786394735857448,
+        "fold_scores": [
+          0.6887240517186815,
+          0.7165990427133991,
+          0.7054458548106461,
+          0.6850171037467196,
+          0.723307131744862
+        ]
+      },
+      "knn_test": {
+        "n": 231,
+        "accuracy": 0.7878787878787878,
+        "macro_f1": 0.7523683024470428,
+        "confusion": [
+          [
+            54,
+            0,
+            3,
+            2,
+            0
+          ],
+          [
+            3,
+            13,
+            9,
+            2,
+            0
+          ],
+          [
+            4,
+            4,
+            31,
+            2,
+            2
+          ],
+          [
+            3,
+            0,
+            1,
+            59,
+            3
+          ],
+          [
+            4,
+            0,
+            3,
+            4,
+            25
+          ]
+        ],
+        "labels": [
+          "blast",
+          "brown_spot",
+          "leaf_scald",
+          "sheath_blight",
+          "tungro"
+        ],
+        "prediction_labels": [
+          "blast",
+          "brown_spot",
+          "leaf_scald",
+          "sheath_blight",
+          "tungro"
+        ],
+        "coverage": 0.70995670995671,
+        "accepted_accuracy": 0.8597560975609756
+      },
+      "svm_test": {
+        "n": 231,
+        "accuracy": 0.7619047619047619,
+        "macro_f1": 0.7252348119250416,
+        "confusion": [
+          [
+            50,
+            3,
+            5,
+            1,
+            0
+          ],
+          [
+            5,
+            12,
+            9,
+            1,
+            0
+          ],
+          [
+            4,
+            4,
+            32,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            1,
+            57,
+            3
+          ],
+          [
+            4,
+            0,
+            5,
+            2,
+            25
+          ]
+        ],
+        "labels": [
+          "blast",
+          "brown_spot",
+          "leaf_scald",
+          "sheath_blight",
+          "tungro"
+        ],
+        "prediction_labels": [
+          "blast",
+          "brown_spot",
+          "leaf_scald",
+          "sheath_blight",
+          "tungro"
+        ]
+      },
+      "test_processing_failures": [],
+      "svm_selected": {
+        "pca": "passthrough",
+        "svc__C": "10.0",
+        "svc__gamma": "scale"
+      },
+      "svm_cv_mean": 0.6808694113853059,
+      "svm_cv_std": 0.04842824706802969,
+      "domains": {
+        "plain": {
+          "n": 231,
+          "accuracy": 0.7878787878787878,
+          "macro_f1": 0.7523683024470428,
+          "confusion": [
+            [
+              54,
+              0,
+              3,
+              2,
+              0
+            ],
+            [
+              3,
+              13,
+              9,
+              2,
+              0
+            ],
+            [
+              4,
+              4,
+              31,
+              2,
+              2
+            ],
+            [
+              3,
+              0,
+              1,
+              59,
+              3
+            ],
+            [
+              4,
+              0,
+              3,
+              4,
+              25
+            ]
+          ],
+          "labels": [
+            "blast",
+            "brown_spot",
+            "leaf_scald",
+            "sheath_blight",
+            "tungro"
+          ],
+          "prediction_labels": [
+            "blast",
+            "brown_spot",
+            "leaf_scald",
+            "sheath_blight",
+            "tungro"
+          ]
+        },
+        "field": {
+          "n": 0,
+          "status": "pending"
+        }
+      },
+      "brightness_stress": [
+        {
+          "transform": "brightness_0.6",
+          "factor": 0.6,
+          "end_to_end_accuracy": 0.683982683982684,
+          "segmentation_failures": 0,
+          "total": 231,
+          "successful_only_metrics": {
+            "n": 231,
+            "accuracy": 0.683982683982684,
+            "macro_f1": 0.6122475124275816,
+            "confusion": [
+              [
+                51,
+                0,
+                1,
+                6,
+                1
+              ],
+              [
+                3,
+                6,
+                8,
+                9,
+                1
+              ],
+              [
+                7,
+                2,
+                23,
+                11,
+                0
+              ],
+              [
+                3,
+                0,
+                0,
+                61,
+                2
+              ],
+              [
+                4,
+                0,
+                7,
+                8,
+                17
+              ]
+            ],
+            "labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ],
+            "prediction_labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ]
+          }
+        },
+        {
+          "transform": "brightness_1.4",
+          "factor": 1.4,
+          "end_to_end_accuracy": 0.48917748917748916,
+          "segmentation_failures": 0,
+          "total": 231,
+          "successful_only_metrics": {
+            "n": 231,
+            "accuracy": 0.48917748917748916,
+            "macro_f1": 0.41542693202462866,
+            "confusion": [
+              [
+                20,
+                1,
+                5,
+                33,
+                0
+              ],
+              [
+                4,
+                5,
+                5,
+                13,
+                0
+              ],
+              [
+                0,
+                7,
+                13,
+                22,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                66,
+                0
+              ],
+              [
+                3,
+                1,
+                3,
+                20,
+                9
+              ]
+            ],
+            "labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ],
+            "prediction_labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ]
+          }
+        }
+      ],
+      "robustness_stress": [
+        {
+          "transform": "brightness_0.6",
+          "factor": 0.6,
+          "end_to_end_accuracy": 0.683982683982684,
+          "segmentation_failures": 0,
+          "total": 231,
+          "successful_only_metrics": {
+            "n": 231,
+            "accuracy": 0.683982683982684,
+            "macro_f1": 0.6122475124275816,
+            "confusion": [
+              [
+                51,
+                0,
+                1,
+                6,
+                1
+              ],
+              [
+                3,
+                6,
+                8,
+                9,
+                1
+              ],
+              [
+                7,
+                2,
+                23,
+                11,
+                0
+              ],
+              [
+                3,
+                0,
+                0,
+                61,
+                2
+              ],
+              [
+                4,
+                0,
+                7,
+                8,
+                17
+              ]
+            ],
+            "labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ],
+            "prediction_labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ]
+          }
+        },
+        {
+          "transform": "brightness_1.4",
+          "factor": 1.4,
+          "end_to_end_accuracy": 0.48917748917748916,
+          "segmentation_failures": 0,
+          "total": 231,
+          "successful_only_metrics": {
+            "n": 231,
+            "accuracy": 0.48917748917748916,
+            "macro_f1": 0.41542693202462866,
+            "confusion": [
+              [
+                20,
+                1,
+                5,
+                33,
+                0
+              ],
+              [
+                4,
+                5,
+                5,
+                13,
+                0
+              ],
+              [
+                0,
+                7,
+                13,
+                22,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                66,
+                0
+              ],
+              [
+                3,
+                1,
+                3,
+                20,
+                9
+              ]
+            ],
+            "labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ],
+            "prediction_labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ]
+          }
+        },
+        {
+          "transform": "blur_sigma_1",
+          "factor": null,
+          "end_to_end_accuracy": 0.5454545454545454,
+          "segmentation_failures": 0,
+          "total": 231,
+          "successful_only_metrics": {
+            "n": 231,
+            "accuracy": 0.5454545454545454,
+            "macro_f1": 0.48750315573844993,
+            "confusion": [
+              [
+                4,
+                20,
+                2,
+                21,
+                12
+              ],
+              [
+                0,
+                15,
+                6,
+                6,
+                0
+              ],
+              [
+                0,
+                10,
+                22,
+                9,
+                2
+              ],
+              [
+                0,
+                1,
+                1,
+                61,
+                3
+              ],
+              [
+                0,
+                1,
+                4,
+                7,
+                24
+              ]
+            ],
+            "labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ],
+            "prediction_labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ]
+          }
+        },
+        {
+          "transform": "blur_sigma_2",
+          "factor": null,
+          "end_to_end_accuracy": 0.4069264069264069,
+          "segmentation_failures": 0,
+          "total": 231,
+          "successful_only_metrics": {
+            "n": 231,
+            "accuracy": 0.4069264069264069,
+            "macro_f1": 0.2703998630019694,
+            "confusion": [
+              [
+                0,
+                2,
+                7,
+                46,
+                4
+              ],
+              [
+                0,
+                2,
+                7,
+                18,
+                0
+              ],
+              [
+                0,
+                3,
+                23,
+                14,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                65,
+                1
+              ],
+              [
+                0,
+                0,
+                12,
+                20,
+                4
+              ]
+            ],
+            "labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ],
+            "prediction_labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ]
+          }
+        },
+        {
+          "transform": "rotate_90",
+          "factor": null,
+          "end_to_end_accuracy": 0.7748917748917749,
+          "segmentation_failures": 0,
+          "total": 231,
+          "successful_only_metrics": {
+            "n": 231,
+            "accuracy": 0.7748917748917749,
+            "macro_f1": 0.7459222283668538,
+            "confusion": [
+              [
+                54,
+                0,
+                3,
+                2,
+                0
+              ],
+              [
+                3,
+                15,
+                7,
+                2,
+                0
+              ],
+              [
+                5,
+                5,
+                28,
+                4,
+                1
+              ],
+              [
+                4,
+                0,
+                1,
+                58,
+                3
+              ],
+              [
+                4,
+                0,
+                4,
+                4,
+                24
+              ]
+            ],
+            "labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ],
+            "prediction_labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ]
+          }
+        },
+        {
+          "transform": "rotate_180",
+          "factor": null,
+          "end_to_end_accuracy": 0.7922077922077922,
+          "segmentation_failures": 0,
+          "total": 231,
+          "successful_only_metrics": {
+            "n": 231,
+            "accuracy": 0.7922077922077922,
+            "macro_f1": 0.7601025271122135,
+            "confusion": [
+              [
+                54,
+                0,
+                3,
+                2,
+                0
+              ],
+              [
+                3,
+                14,
+                7,
+                3,
+                0
+              ],
+              [
+                3,
+                5,
+                31,
+                3,
+                1
+              ],
+              [
+                3,
+                0,
+                1,
+                59,
+                3
+              ],
+              [
+                5,
+                0,
+                3,
+                3,
+                25
+              ]
+            ],
+            "labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ],
+            "prediction_labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ]
+          }
+        },
+        {
+          "transform": "rotate_15",
+          "factor": null,
+          "end_to_end_accuracy": 0.7445887445887446,
+          "segmentation_failures": 0,
+          "total": 231,
+          "successful_only_metrics": {
+            "n": 231,
+            "accuracy": 0.7445887445887446,
+            "macro_f1": 0.6937505423676946,
+            "confusion": [
+              [
+                47,
+                1,
+                4,
+                5,
+                2
+              ],
+              [
+                2,
+                9,
+                9,
+                6,
+                1
+              ],
+              [
+                4,
+                5,
+                30,
+                2,
+                2
+              ],
+              [
+                1,
+                0,
+                1,
+                62,
+                2
+              ],
+              [
+                2,
+                0,
+                2,
+                8,
+                24
+              ]
+            ],
+            "labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ],
+            "prediction_labels": [
+              "blast",
+              "brown_spot",
+              "leaf_scald",
+              "sheath_blight",
+              "tungro"
+            ]
+          }
+        }
+      ],
+      "processing_time": {
+        "mean_ms": 244.97515656684084,
+        "std_ms": 15.313483430145762
+      },
+      "preprocessing_cv": [
+        {
+          "variant": "without_preprocessing",
+          "macro_f1_mean": 0.5616174676805779,
+          "macro_f1_std": 0.026827484010390243,
+          "fold_scores": [
+            0.5319443451646843,
+            0.5758419552494345,
+            0.5632659932659932,
+            0.5393791781988504,
+            0.597655866523927
+          ]
+        },
+        {
+          "variant": "with_preprocessing",
+          "macro_f1_mean": 0.5290491076389927,
+          "macro_f1_std": 0.03237945102797787,
+          "fold_scores": [
+            0.5343515615929408,
+            0.5277446646423711,
+            0.5741561585702133,
+            0.4830070651742478,
+            0.5259860882151903
+          ]
+        },
+        {
+          "variant": "lab_rule_baseline",
+          "macro_f1_mean": 0.5971593049324954,
+          "macro_f1_std": 0.06426159038076765,
+          "fold_scores": [
+            0.5579741379310345,
+            0.7027857598978289,
+            0.5560435554968086,
+            0.554375227686703,
+            0.6146178436501017
+          ]
+        }
+      ]
+    }
+  },
+  "field_photos": 0,
+  "limitations": [
+    "Image-level proxy groups must be audited against plant/session identity.",
+    "Severity cutoffs are project conventions, not an agronomic disease scale."
+  ],
+  "segmentation": {
+    "n": 0,
+    "required": 30,
+    "status": "pending",
+    "failures": 0,
+    "details": "results/segmentation.json"
+  },
+  "field_requirement": "pending"
+}
